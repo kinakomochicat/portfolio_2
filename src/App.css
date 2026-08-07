@@ -1,0 +1,43 @@
+* {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  box-sizing: border-box;
+  letter-spacing: 0.2em;
+}
+
+body {
+  color: var(--text-basic);
+  background-color: var(--color-base);
+  font-weight: 500;
+}
+
+.black-flame {
+  margin: var(--page-margin-block) var(--page-margin-inline);
+  border: 3px solid var(--text-basic);
+
+}
+
+.page-transition {
+  animation: page-fade-in 850ms ease-in-out both;
+}
+
+@keyframes page-fade-in {
+  0%, 15% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .black-flame {
+    border: 0;
+  }
+}

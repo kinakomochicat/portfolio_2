@@ -1,0 +1,18 @@
+:root {
+  --page-margin-block: 40px;
+  --page-margin-inline: 35px;
+  --color-base: #F1EDE7;
+  --color-accent: #8795BC;
+  --color-accent-thin: #C9CDD8;
+  --color-gray: #D9D9D9;
+  --text-basic: #545454
+
+
+}
+
+@media (max-width: 800px) {
+  :root {
+    --page-margin-block: 12px;
+    --page-margin-inline: 12px;
+  }
+}
